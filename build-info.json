@@ -1,21 +1,21 @@
 {
-  "name": "Build null with GeyserMC build 1336",
+  "name": "Build null with GeyserMC build 1338",
   "version": "null",
   "tags": [
-    "/geysermc-proxy:null-1336",
+    "/geysermc-proxy:null-1338",
     "/geysermc-proxy:null",
-    "/geysermc-proxy:1336",
+    "/geysermc-proxy:1338",
     "/geysermc-proxy:latest"
   ],
   "geyser": {
     "version": "2.12.2",
-    "build": 1336,
-    "head_sha": "418025ba1d2e4f73c1019877bd72b442ba37d130",
-    "time": "2026-12-15T00:47:25.332Z",
+    "build": 1338,
+    "head_sha": "70bd3faf4aad90f0f91eb57ef8787ab4982f1ad1",
+    "time": "2026-12-15T18:03:00.603Z",
     "artifact": {
       "name": "Geyser-Standalone.jar",
-      "url": "https://download.geysermc.org/v2/projects/geyser/versions/2.12.2/builds/1336/downloads/standalone",
-      "sha256": "fb853ffcffee9e4d16c520cb9a1eb7e02b6e0758e9877a45a9e66a5c79216c0a"
+      "url": "https://download.geysermc.org/v2/projects/geyser/versions/2.12.2/builds/1338/downloads/standalone",
+      "sha256": "e31ecf7deb866a053c68accb1a9cd8cf6609e0c1b01dd7c157213e9748c94ab9"
     }
   }
 }
